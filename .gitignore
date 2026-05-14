@@ -1,0 +1,33 @@
+# API Keys - never upload these!
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment - too large to upload
+venv/
+.venv/
+env/
+
+# Audio files - too large
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.webm
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Windows files
+.DS_Store
+Thumbs.db
+
+# Whisper model cache - downloads automatically
+*.pt
